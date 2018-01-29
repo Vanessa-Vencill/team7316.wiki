@@ -4,4 +4,8 @@
 2. Video Demo
 * Primary: Mitch
 
-3. App functionality for 
+3. App functionality from Sprint 1 for Video Demo
+* Primary: Ben
+* Secondary: Chris 
+
+
