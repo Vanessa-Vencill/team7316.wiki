@@ -41,4 +41,7 @@ The last statement `else loading` tells Angular if the condition is not met to s
 
 Angular template tags are not rendered in the browser until needed. When the user is not loaded Angular will show the loading template. Once loaded it will render the div element with the user content.
 
-With this new syntax we can reduce the need of the async pipe while having a nice feedback mechanism for when to show a loading indicator for users. Make sure to check out the demo below!
+With this new syntax we can reduce the need of the async pipe.
+
+### User Roles in Map Component
+This can be relooked at, but currently this method of using `*ngIf="user | async; let user; else anonymous"` enables us to load one template if there is no user found (authState is null), and load another template if someone is signed in. Further, upon being signed in, the app can determine from the user observable whether they are a volunteer or a nonprofit and display the appropriate UI elements accordingly.
