@@ -25,3 +25,11 @@ See the following lines of code. (Please note that ' is supposed to be ` but the
                      
 ## Angular Async Template
 The [tutorial here](https://coryrylan.com/blog/angular-async-data-binding-with-ng-if-and-ng-else) does a great job of explaining how to wait until the user data is retrieved from Firestore before updating the view.
+
+`<div *ngIf="user | async; let user; else loading">`
+
+First we are using a traditional `*ngIf` in combination with the `async` pipe to show our element if the user is loaded.
+
+Next is the `let user;` statement in the `*ngIf`. Here we are creating a local template variable that Angular assigns the value from the Observable. This allows us to interact directly with our user Object without having to use the `async` pipe over and over.
+
+The last statement `else loading` tells Angular if the condition is not met to show the loading template. The loading template is denoted using the `ng-template` tag with a `#loading` template reference name.
