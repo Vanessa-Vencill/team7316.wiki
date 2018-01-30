@@ -1,5 +1,7 @@
 ## Observables
-Observables appear to so far play a significant role in developing out application. It is a way to enable asynchronous updating of template (html) as well as module (component) variables. 
+Observables appear to so far play a significant role in developing out application. It is a way to enable asynchronous updating of template (html) as well as module (component) variables.
+
+**Note**: Since it seems to be the convention, declare any observable as you would a variable, but then append '$' to the end [(search for 'prop$' here)](https://toddmotto.com/angular-ngif-async-pipe). For the example below, the convention is `user$: Observable<User>;` rather than `user: Observable<User>;`
 
 For instance, let's say we want to retrieve the data associated with the current user (to determine if they are a volunteer or nonprofit). There are a few steps that actually need to be taken in order to retrieve a single document from Angular Firestore Database. 
 
