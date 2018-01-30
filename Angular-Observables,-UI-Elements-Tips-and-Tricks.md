@@ -11,7 +11,7 @@ See the following lines of code. (Please note that ' is supposed to be ` but the
 
 `private linkRef: AngularFirestoreDocument<User>;` // Necessary for next line, not can get collection with AngularFirestoreCollection<Type>
 
-`this.linkRef = this.afs.doc('users/${this.uid}');` // Pass in the AngularFirestore to the constructor as afs
+`this.linkRef = this.afs.doc('users/${this.uid}');` // Pass in the AngularFirestore to the constructor as afs. Use the doc function and pass in the path to the document we want to get a reference for.
 
 `this.user = this.linkRef.valueChanges();` // Now we have an observable that can notify subscribers of any changes
 
