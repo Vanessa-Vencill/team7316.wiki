@@ -27,6 +27,8 @@ See the following lines of code. (Please note that ' is supposed to be ` but the
 The [tutorial here](https://coryrylan.com/blog/angular-async-data-binding-with-ng-if-and-ng-else) does a great job of explaining how to wait until the user data is retrieved from Firestore before updating the view. The following 
 information is taken from the linked tutorial and shows how data binds between the component and the view/template (in an asynchronous manner), and also how to persist that data once loaded.
 
+**Note** The scope of the user template variable declared below (with `let user`), is limited to the child elements of the div element. So, if another element is at the same level or a parent of the element with the *ngIf, then `user` will be undefined.
+
 `<div *ngIf="user | async; let user; else loading">`
 
 First we are using a traditional `*ngIf` in combination with the `async` pipe to show our element if the user is loaded.
