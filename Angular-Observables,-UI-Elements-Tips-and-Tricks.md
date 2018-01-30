@@ -1,13 +1,13 @@
 ## Observables
 Observables appear to so far play a significant role in developing out application. It is a way to enable asynchronous updating of template (html) as well as module (component) variables.
 
-**Note**: Since it seems to be the convention, declare any observable as you would a variable, but then append '$' to the end [(search for 'prop$' here)](https://toddmotto.com/angular-ngif-async-pipe). For the example below, the convention is `user$: Observable<User>;` rather than `user: Observable<User>;`
+**Note**: Since it seems to be the convention, declare any observable as you would a variable, but then append '$' to the end ([search for 'prop$' here](https://toddmotto.com/angular-ngif-async-pipe)). For the example below, the convention is `user$: Observable<User>;` rather than `user: Observable<User>;`
 
 For instance, let's say we want to retrieve the data associated with the current user (to determine if they are a volunteer or nonprofit). There are a few steps that actually need to be taken in order to retrieve a single document from Angular Firestore Database. 
 
 See the following lines of code. (Please note that ' is supposed to be ` but the Wiki doesn't seem to like escape characters).
     
-`user: Observable<User>; // An instance of an observable of our implemented User object`      
+`user$: Observable<User>; // An instance of an observable of our implemented User object`      
 
 `userData: User;` // This will be used to reference the actual user data retrieved from the observable in our component
 
@@ -15,9 +15,9 @@ See the following lines of code. (Please note that ' is supposed to be ` but the
 
 `this.linkRef = this.afs.doc('users/${this.uid}');` // Pass in the AngularFirestore to the constructor as afs. Use the doc function and pass in the path to the document we want to get a reference for.
 
-`this.user = this.linkRef.valueChanges();` // Now we have an observable that can notify subscribers of any changes
+`this.user$ = this.linkRef.valueChanges();` // Now we have an observable that can notify subscribers of any changes
 
-`this.user.subscribe(userData => {` // userData is finally the data we want from Firestore. Note that the scope
+`this.user$.subscribe(userData => {` // userData is finally the data we want from Firestore. Note that the scope
 
     `console.log(userData);`        // of userData is restricted to inside these curly braces, unless we assign
 
@@ -31,7 +31,7 @@ information is taken from the linked tutorial and shows how data binds between t
 
 **Note** The scope of the user template variable declared below (with `let user`), is limited to the child elements of the div element. So, if another element is at the same level or a parent of the element with the *ngIf, then `user` will be undefined.
 
-`<div *ngIf="user | async; let user; else loading">`
+`<div *ngIf="user$ | async; let user; else loading">`
 
 First we are using a traditional `*ngIf` in combination with the `async` pipe to show our element if the user is loaded.
 
