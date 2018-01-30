@@ -11,15 +11,15 @@ See the following lines of code. (Please note that ' is supposed to be ` but the
 
 `private linkRef: AngularFirestoreDocument<User>;` // Necessary for next line, not can get collection with AngularFirestoreCollection<Type>
 
-`this.linkRef = this.afs.doc('users/${this.uid}'); // Pass in the AngularFirestore to the constructor as afs`
+`this.linkRef = this.afs.doc('users/${this.uid}');` // Pass in the AngularFirestore to the constructor as afs
 
-`this.user = this.linkRef.valueChanges(); // Now we have an observable that can notify subscribers of any changes`
+`this.user = this.linkRef.valueChanges();` // Now we have an observable that can notify subscribers of any changes
 
-`this.user.subscribe(userData => { // userData is finally the data we want from Firestore. Note that the scope`
+`this.user.subscribe(userData => {` // userData is finally the data we want from Firestore. Note that the scope
 
-    `console.log(userData);        // of userData is restricted to inside these curly braces, unless we assign`
+    `console.log(userData);`        // of userData is restricted to inside these curly braces, unless we assign
 
-    `this.userData = userData      // it to a field variable.`
+    `this.userData = userData`      // it to a field variable.
 
 `});`         
                      
