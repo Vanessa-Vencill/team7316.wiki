@@ -24,7 +24,8 @@ See the following lines of code. (Please note that ' is supposed to be ` but the
 `});`         
                      
 ## Angular Async Template
-The [tutorial here](https://coryrylan.com/blog/angular-async-data-binding-with-ng-if-and-ng-else) does a great job of explaining how to wait until the user data is retrieved from Firestore before updating the view.
+The [tutorial here](https://coryrylan.com/blog/angular-async-data-binding-with-ng-if-and-ng-else) does a great job of explaining how to wait until the user data is retrieved from Firestore before updating the view. The following 
+information is taken from the linked tutorial and shows how data binds between the component and the view/template (in an asynchronous manner), and also how to persist that data once loaded.
 
 `<div *ngIf="user | async; let user; else loading">`
 
