@@ -33,3 +33,9 @@ First we are using a traditional `*ngIf` in combination with the `async` pipe to
 Next is the `let user;` statement in the `*ngIf`. Here we are creating a local template variable that Angular assigns the value from the Observable. This allows us to interact directly with our user Object without having to use the `async` pipe over and over.
 
 The last statement `else loading` tells Angular if the condition is not met to show the loading template. The loading template is denoted using the `ng-template` tag with a `#loading` template reference name.
+
+`<template #loading>Loading User Data...</template>`
+
+Angular template tags are not rendered in the browser until needed. When the user is not loaded Angular will show the loading template. Once loaded it will render the div element with the user content.
+
+With this new syntax we can reduce the need of the async pipe while having a nice feedback mechanism for when to show a loading indicator for users. Make sure to check out the demo below!
