@@ -7,9 +7,9 @@ See the following lines of code. (Please note that ' is supposed to be ` but the
     
 `user: Observable<User>; // An instance of an observable of our implemented User object`      
 
-`userData: User;`
+`userData: User;` // This will be used to reference the actual user data retrieved from the observable in our component
 
-`private linkRef: AngularFirestoreDocument<User>;`
+`private linkRef: AngularFirestoreDocument<User>;` // Necessary for next line, not can get collection with AngularFirestoreCollection<Type>
 
 `this.linkRef = this.afs.doc('users/${this.uid}'); // Pass in the AngularFirestore to the constructor as afs`
 
