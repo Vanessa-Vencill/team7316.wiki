@@ -23,7 +23,10 @@ See the following lines of code. (Please note that ' is supposed to be ` but the
 
     `this.userData = userData`      // it to a field variable.
 
-`});`         
+`});`   
+
+### Observable<Type>.subscribe()
+It appears that when invoking the subscribe() method of an Observable, no matter where that method invocation takes place, it will be invoked. Be very careful of this. Bugs can present themselves by having odd flow of executions if one is not careful and puts these function invocations in ill-thought out places.      
                      
 ## Angular Async Template
 The [tutorial here](https://coryrylan.com/blog/angular-async-data-binding-with-ng-if-and-ng-else) does a great job of explaining how to wait until the user data is retrieved from Firestore before updating the view. The following 
