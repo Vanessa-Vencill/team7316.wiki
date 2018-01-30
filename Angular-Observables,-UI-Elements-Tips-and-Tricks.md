@@ -1,0 +1,26 @@
+### Observables
+Observables appear to so far play a significant role in developing out application. It is a way to enable asynchronous updating of template (html) as well as module (component) variables. 
+
+For instance, let's say we want to retrieve the data associated with the current user (to determine if they are a volunteer or nonprofit). There are a few steps that actually need to be taken in order to retrieve a single document from Angular Firestore Database. 
+
+See the following lines of code. (Please note that ' is supposed to be ` but the Wiki doesn't seem to like escape characters).
+    
+`user: Observable<User>; // An instance of an observable of our implemented User object`      
+
+`userData: User;`
+
+`private linkRef: AngularFirestoreDocument<User>;`
+
+`this.linkRef = this.afs.doc('users/${this.uid}'); // Pass in the AngularFirestore to the constructor as afs`
+
+`this.user = this.linkRef.valueChanges(); // Now we have an observable that can notify subscribers of any changes`
+
+`this.user.subscribe(userData => { // userData is finally the data we want from Firestore. Note that the scope`
+
+    `console.log(userData);        // of userData is restricted to inside these curly braces, unless we assign`
+
+    `this.userData = userData      // it to a field variable.`
+
+`});`         
+                     
+https://coryrylan.com/blog/angular-async-data-binding-with-ng-if-and-ng-else
