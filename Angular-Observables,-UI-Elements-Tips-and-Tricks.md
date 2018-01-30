@@ -1,4 +1,4 @@
-### Observables
+## Observables
 Observables appear to so far play a significant role in developing out application. It is a way to enable asynchronous updating of template (html) as well as module (component) variables. 
 
 For instance, let's say we want to retrieve the data associated with the current user (to determine if they are a volunteer or nonprofit). There are a few steps that actually need to be taken in order to retrieve a single document from Angular Firestore Database. 
@@ -23,4 +23,5 @@ See the following lines of code. (Please note that ' is supposed to be ` but the
 
 `});`         
                      
-https://coryrylan.com/blog/angular-async-data-binding-with-ng-if-and-ng-else
+## Angular Async Template
+The [tutorial here](https://coryrylan.com/blog/angular-async-data-binding-with-ng-if-and-ng-else) does a great job of explaining how to wait until the user data is retrieved from Firestore before updating the view.
