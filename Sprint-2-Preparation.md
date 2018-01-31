@@ -1,11 +1,9 @@
 1. Memo
-* Primary: Lorita
-
+    - Primary: Lorita
 2. Video Demo
-* Primary: Mitch
-
+    - Primary: Mitch
 3. App functionality from Sprint 1 for Video Demo
-* Primary: Ben
-* Secondary: Chris 
+    - Primary: Ben
+    - Secondary: Chris 
 
 
