@@ -1,5 +1,5 @@
 ## Video
-![Sprint 1 Demo video](https://drive.google.com/open?id=10T1QEMC626R-pSV3MFekHzD8o-yW228g)
+[Sprint 1 Demo video](https://drive.google.com/open?id=10T1QEMC626R-pSV3MFekHzD8o-yW228g)
 <br>
 <br>
 
