@@ -6,7 +6,6 @@ This wiki contains domain and implementation documentation.
 Documentation of sprints is also documented here.
 
 ## Primary Components
----
 * [[Map]] - Info on using Google Maps and Firebase for the main page
 * [[Authentication]] - Info on using Firebase for the accounts
 * [[Events]] - Info on the creation and storage of events
@@ -18,6 +17,5 @@ Documentation of sprints is also documented here.
 * [[Model]] - How all the components fit together
 
 ## Sprints
----
 * [[Sprint 1 Demo]]
 * [[Sprint 2 Preparation]]
