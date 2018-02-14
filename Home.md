@@ -1,1 +1,1 @@
-Welcome to the team7316 wiki!
+Welcome to the team7316 Volunteer Quest wiki!
