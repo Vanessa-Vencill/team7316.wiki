@@ -1,9 +1,11 @@
-# Search Pipes#WORK IN PROGRESS 
+# Search Pipes
 
 In angular, Pipes are a powerful way to manipulate Observables. 
 A pipe takes in data and transforms it to a specified output.
 
 The key function of a pipe is the transform function. This defines how the pipe modifies the data from input to output.
+
+## Pipes In Our Application
 
 Let's look at an example of how we use pipes to filter events by category:
 
